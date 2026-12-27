@@ -1,0 +1,7 @@
+# srodowisko lokalne: EDA
+huggingface_hub
+jupyter
+matplotlib
+pandas
+pillow
+scikit-learn

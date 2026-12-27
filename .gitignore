@@ -4,11 +4,14 @@ data/
 *.pt
 *.pth
 *.onnx
-!samples/
+# wagi koncowe musza byc w repo (docker compose up po klonowaniu)
+!models/*.pt
+!models/*.onnx
 # python
 __pycache__/
 *.pyc
 .venv/
+.cache/
 venv/
 .ipynb_checkpoints/
 .pytest_cache/
